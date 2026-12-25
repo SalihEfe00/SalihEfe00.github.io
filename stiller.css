@@ -1159,6 +1159,129 @@ h3 {
   }
 }
 
+/* Finans Takip and Hayat Panosu duo cards */
+.duo-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 56px;
+  align-items: stretch;
+}
+
+.duo-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: var(--border);
+  border-radius: 0;
+  box-shadow: var(--shadow-md);
+}
+
+.duo-card--finans {
+  background: var(--cobalt);
+  color: var(--white);
+}
+
+.duo-card--pano {
+  background: var(--tomato);
+  color: var(--ink);
+}
+
+.duo-card .duo-media,
+.duo-card .duo-thumb {
+  aspect-ratio: 16 / 10;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--white);
+  overflow: hidden;
+}
+
+.duo-card .duo-media {
+  border-bottom: var(--border);
+}
+
+.duo-thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.duo-card .duo-thumb {
+  border-bottom: var(--border);
+}
+
+.duo-card .duo-thumb:first-child {
+  border-right: var(--border);
+}
+
+.duo-card .duo-media img,
+.duo-card .duo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+  display: block;
+}
+
+.duo-card .media-trigger:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: -6px;
+}
+
+.duo-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.duo-title {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.duo-desc {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: inherit;
+}
+
+.duo-list {
+  width: 100%;
+  max-width: none;
+  color: inherit;
+}
+
+.duo-list li {
+  color: inherit;
+}
+
+.duo-note {
+  margin: auto 0 0;
+  padding-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: inherit;
+}
+
+@media (max-width: 900px) {
+  .duo-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Asymmetric postmodern video collage */
 .video-grid {
   display: grid;
